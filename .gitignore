@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.terraform/
+*.tfstate*
+.env
+.vscode/
+.DS_Store

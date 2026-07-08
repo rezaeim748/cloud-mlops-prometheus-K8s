@@ -1,0 +1,15 @@
+services:
+  ml-service:
+    build: .
+    container_name: mlops-ml-service
+    ports:
+      - "8005:8005"
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    container_name: mlops-prometheus
+    volumes:
+      - ./observability/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
+    depends_on:
+      - ml-service
