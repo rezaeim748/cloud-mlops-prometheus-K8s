@@ -1,0 +1,9 @@
+{
+  "requests": 300,
+  "total_seconds": 2.717,
+  "throughput_rps": 110.4,
+  "p50_ms": 8.093,
+  "p95_ms": 11.682,
+  "p99_ms": 28.581,
+  "prometheus_scrape_verified": true
+}
